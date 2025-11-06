@@ -305,7 +305,7 @@ export default function HomePage() {
           />
         </div>
         
-        <h1 className="text-xl font-bold mb-4 text-blue-700">ẨN HỌA THIÊN ÂN</h1>
+        <h1 className="text-xl font-bold mb-4 text-blue-700">GAME ĐẠT TẠO</h1>
         <div className="flex items-center justify-center">
           <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-blue-700"></div>
         </div>
